@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Real-Time Chat</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <div class="app">
+            <header>
+                <h1>💬 Real-Time Chat</h1>
+                <div class="you">
+                    <input id="nameInput" type="text" placeholder="Your name…" maxlength="24" />
+                    <button id="joinBtn">Join</button>
+                </div>
+            </header>
+
+            <main>
+                <aside>
+                    <h3>Online</h3>
+                    <ul id="users"></ul>
+                </aside>
+
+                <section class="chat">
+                    <ul id="messages"></ul>
+                    <div id="typing"></div>
+                </section>
+            </main>
+
+            <footer>
+                <input id="msgInput" type="text" placeholder="Type a message…" maxlength="500" disabled />
+                <button id="sendBtn" disabled>Send</button>
+            </footer>
+        </div>
+
+        <script src="client.js"></script>
+    </body>
+
+</html>
